@@ -15,3 +15,19 @@ def carica_muscoli():
     except json.JSONDecodeError:
         print("ERRORE: Il file JSON contiene un errore di sintassi.")
         return []
+
+FILE_SCHEDA = "data/scheda.json"
+
+def carica_scheda():  # serve a caricare nella scheda l'esercizio
+    try:
+        with open(FILE_SCHEDA, "r", encoding="utf-8") as file:
+            return json.load(file)
+    except FileNotFoundError:
+        return []
+    except json.JSONDecodeError:
+        print("ERRORE: scheda.json contiene un errore di sintassi.")
+        return []
+
+def salva_scheda(scheda):
+    with open(FILE_SCHEDA, "w", encoding="utf-8") as file:
+        json.dump(scheda, file, indent=4, ensure_ascii=False)
