@@ -28,6 +28,9 @@ def avvia_app():
     card_info = tk.Frame(pannello_destro, bg="#1e1e2e", padx=20, pady=20)
     card_info.pack(fill="x", pady=(0, 20))
 
+    label_feedback = tk.Label(pannello_destro, text="", bg="#282a36", fg="white", font=tkfont.Font(size=13, weight="bold"))
+    label_feedback.pack(pady=(0, 10))
+
     label_titolo = tk.Label(card_info, text="Seleziona un muscolo", bg="#1e1e2e", fg="white", font=tkfont.Font(size=28, weight="bold"))
     label_titolo.pack(pady=(0, 10))
     
@@ -103,6 +106,21 @@ def avvia_app():
             btn_gira.config(text="Gira (fronte/retro)")
         disegna_zone(vista_attuale)
 
+    def aggiungi_alla_scheda(id_muscolo, esercizio, spin_set, spin_rep):
+        try:
+            n_set = int(spin_set.get())
+            n_rep = int(spin_rep.get())
+        except ValueError:
+            label_feedback.config(text="Inserisci numeri validi", fg="#ff5555")
+            return
+
+        nuovo = dati.aggiungi_esercizio(id_muscolo, esercizio["nome"], n_set, n_rep)
+
+        if nuovo:
+            label_feedback.config(text=f"{esercizio['nome']} aggiunto: {n_set}x{n_rep}", fg="#50fa7b")
+        else:
+            label_feedback.config(text=f"{esercizio['nome']} aggiornato: {n_set}x{n_rep}", fg="#ffb86c")
+
     def quando_clicchi(event):
         item_id = canvas.find_withtag("current")
         if not item_id:
@@ -142,6 +160,22 @@ def avvia_app():
                                           padx=10, pady=5, relief="flat", cursor="hand2",
                                           command=lambda url=es["video_url"]: webbrowser.open(url))
                     btn_video.pack(anchor="w", pady=(5, 0))
+
+                    controlli = tk.Frame(riga, bg="#1e1e2e")
+                    controlli.pack(anchor="w", pady=(10, 0))
+
+                    tk.Label(controlli, text="Set:", bg="#1e1e2e", fg="white").pack(side="left")
+                    spin_set = tk.Spinbox(controlli, from_=1, to=10, width=3, state="readonly")
+                    spin_set.pack(side="left", padx=(5, 15))
+
+                    tk.Label(controlli, text="Rep:", bg="#1e1e2e", fg="white").pack(side="left")
+                    spin_rep = tk.Spinbox(controlli, from_=1, to=50, width=3, state="readonly")
+                    spin_rep.pack(side="left", padx=(5, 15))
+
+                    tk.Button(controlli, text="Aggiungi", bg="#50fa7b", fg="#1e1e2e",
+                              relief="flat", cursor="hand2", padx=4, pady=1, font=tkfont.Font(size=9),
+                              command=lambda m=muscolo_trovato["id"], e=es, s=spin_set, r=spin_rep: aggiungi_alla_scheda(m, e, s, r)
+                              ).pack(side="left")
 
     btn_gira = tk.Button(pannello_sinistro, text="Gira (fronte/retro)", command=gira_vista, bg="#44475a", fg="white", padx=10, pady=5, relief="flat", cursor="hand2", font=tkfont.Font(size=12))
     btn_gira.pack(pady=10)
