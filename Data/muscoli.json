@@ -1,24 +1,25 @@
+
 [
   {
     "id": "pettorali",
     "nome": "Pettorali",
-    "funzione": "Avvicinano il braccio al corpo e lo spingono in avanti: servono in ogni movimento di spinta.",
+    "funzione": "Avvicinano il braccio al centro del corpo e contribuiscono ai movimenti di spinta e alla rotazione interna della spalla.",
     "esercizi": [
       {
         "nome": "Panca piana",
-        "descrizione": "Distesi su una panca, si spinge il bilanciere dal petto verso l'alto.",
+        "descrizione": "Distesi sulla panca, si abbassa il bilanciere verso il petto e poi lo si spinge verso l'alto estendendo le braccia.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/hWbUlkb5Ms4"
       },
       {
         "nome": "Push-up",
-        "descrizione": "Corpo teso, si scende col petto verso terra e si risale spingendo.",
+        "descrizione": "Con il corpo allineato, si piegano i gomiti abbassando il petto verso terra e poi si spinge per tornare alla posizione iniziale.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/pKZ-lkKKMws"
       },
       {
         "nome": "Incline Chest Press",
-        "descrizione": "Con un appoggio alla schiena, si spinge il macchinario verso avanti.",
+        "descrizione": "Seduti con la schiena appoggiata, si spingono le maniglie in avanti e leggermente verso l'alto, poi si ritorna lentamente.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/i3e4CG5tnfs"
       }
@@ -27,23 +28,23 @@
   {
     "id": "spalle",
     "nome": "Spalle (deltoidi)",
-    "funzione": "Sollevano e ruotano il braccio in ogni direzione.",
+    "funzione": "Sollevano il braccio e contribuiscono ai movimenti di abduzione, flessione ed estensione della spalla.",
     "esercizi": [
       {
         "nome": "Military press",
-        "descrizione": "In piedi, si spinge il bilanciere o i manubri sopra la testa.",
+        "descrizione": "In piedi, si spinge il bilanciere o i manubri sopra la testa fino a distendere le braccia.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/4LBVP2Oe7fg"
       },
       {
         "nome": "Alzate laterali",
-        "descrizione": "Con manubri leggeri si alzano le braccia di lato fino all'altezza delle spalle.",
+        "descrizione": "Con un manubrio per mano, si sollevano le braccia lateralmente fino circa all'altezza delle spalle, mantenendo i gomiti leggermente piegati.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/Kl3LEzQ5Zqs"
       },
       {
         "nome": "Pike push-up",
-        "descrizione": "Dalla posizione a V rovesciata si scende con la testa verso terra e si spinge.",
+        "descrizione": "Dalla posizione a V rovesciata, si piegano i gomiti portando la testa verso il pavimento e poi si spinge per tornare alla posizione iniziale.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/V6BtY3Lt0Ys"
       }
@@ -52,23 +53,23 @@
   {
     "id": "bicipiti",
     "nome": "Bicipiti",
-    "funzione": "Piegano il gomito e ruotano l'avambraccio: servono per tirare e sollevare.",
+    "funzione": "Flettono il gomito e ruotano l'avambraccio portando il palmo verso l'alto.",
     "esercizi": [
       {
         "nome": "Curl con bilanciere",
-        "descrizione": "In piedi, si piegano i gomiti portando il bilanciere verso le spalle.",
+        "descrizione": "In piedi, si piegano i gomiti portando il bilanciere verso le spalle, mantenendo i gomiti vicini al busto.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/54x2WF1_Suc"
       },
       {
         "nome": "Curl a martello",
-        "descrizione": "Con presa neutra si piegano i gomiti: lavora anche l'avambraccio.",
+        "descrizione": "Con i palmi rivolti uno verso l'altro, si piegano i gomiti portando i manubri verso le spalle.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/Z7gLnOCO89c"
       },
       {
         "nome": "Chin-up (trazioni supine)",
-        "descrizione": "Alla sbarra con presa a palmi verso di te, si sale col mento sopra la sbarra.",
+        "descrizione": "Appesi alla sbarra con i palmi rivolti verso di sé, si tira il corpo verso l'alto fino a portare il mento sopra la sbarra.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/Oi3bW9nQmGI"
       }
@@ -77,23 +78,23 @@
   {
     "id": "addominali",
     "nome": "Addominali",
-    "funzione": "Stabilizzano il tronco, lo flettono e proteggono la colonna vertebrale.",
+    "funzione": "Stabilizzano il tronco, flettono la colonna vertebrale e contrastano i movimenti eccessivi di rotazione ed estensione.",
     "esercizi": [
       {
         "nome": "Crunch",
-        "descrizione": "Distesi, si solleva il busto accorciando la distanza tra costole e bacino.",
+        "descrizione": "Distesi sulla schiena, si sollevano leggermente le spalle da terra avvicinando le costole al bacino.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/PkzgZxrf0Qs"
       },
       {
         "nome": "Plank",
-        "descrizione": "In appoggio sugli avambracci, si mantiene il corpo dritto per tempo.",
+        "descrizione": "In appoggio sugli avambracci e sulle punte dei piedi, si mantiene il corpo allineato contraendo addominali e glutei.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/9ShnhdZpfjc"
       },
       {
         "nome": "Leg raise",
-        "descrizione": "Appesi o distesi, si alzano le gambe tese controllando la discesa.",
+        "descrizione": "Distesi sulla schiena o appesi alla sbarra, si sollevano le gambe controllando il movimento e si abbassano lentamente mantenendo il controllo del bacino.",
         "tipo": "calisthenics",
         "video_url": "http://youtube.com/shorts/XQc0WHO90Lk"
       }
@@ -102,23 +103,23 @@
   {
     "id": "quadricipiti",
     "nome": "Quadricipiti",
-    "funzione": "Estendono il ginocchio: servono per camminare, saltare e alzarsi.",
+    "funzione": "Estendono il ginocchio e contribuiscono alla stabilità della gamba durante camminata, corsa e salti.",
     "esercizi": [
       {
         "nome": "Squat",
-        "descrizione": "Si scende piegando anche e ginocchia e si risale spingendo coi piedi.",
+        "descrizione": "In piedi, si piegano anche e ginocchia abbassando il bacino, poi si torna in piedi spingendo contro il pavimento.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/PPmvh7gBTi0"
       },
       {
         "nome": "Leg press",
-        "descrizione": "Seduti alla pressa, si spinge la pedana con le gambe.",
+        "descrizione": "Seduti alla pressa, si piegano le ginocchia avvicinando la pedana e poi la si spinge allontanandola dal corpo.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/nDh_BlnLCGc"
       },
       {
         "nome": "Squat bulgaro",
-        "descrizione": "Appoggia il piedre dietro alla panca, tieni i pesi e scendi piegando la gamba poi spingi",
+        "descrizione": "Con un piede appoggiato dietro su una panca, si piega la gamba anteriore abbassando il bacino e poi si spinge per risalire.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/Cow3ESXmrTU"
       }
@@ -127,23 +128,23 @@
   {
     "id": "avambracci",
     "nome": "Avambracci",
-    "funzione": "Muovono polso e dita e determinano la forza di presa.",
+    "funzione": "Permettono i movimenti del polso e delle dita e contribuiscono alla forza di presa.",
     "esercizi": [
       {
         "nome": "Wrist curl",
-        "descrizione": "Con avambracci appoggiati, si flette il polso con un manubrio.",
+        "descrizione": "Con gli avambracci appoggiati e i palmi rivolti verso l'alto, si piegano i polsi sollevando il manubrio.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/wSwo6mKHgZI"
       },
       {
         "nome": "Farmer carry",
-        "descrizione": "Si cammina tenendo due pesi pesanti, uno per mano.",
+        "descrizione": "Si cammina mantenendo un peso in ciascuna mano, con le braccia distese e il busto stabile.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/Ozp9nI_w4xo"
       },
       {
         "nome": "Dead hang",
-        "descrizione": "Appesi alla sbarra per più tempo possibile.",
+        "descrizione": "Appesi alla sbarra con le braccia distese, si mantiene la presa cercando di restare sospesi il più a lungo possibile.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/ye0atdeiXlU"
       }
@@ -152,23 +153,23 @@
   {
     "id": "trapezio",
     "nome": "Trapezio",
-    "funzione": "Solleva e avvicina le scapole e sostiene il collo.",
+    "funzione": "Solleva, abbassa e avvicina le scapole, contribuendo alla loro stabilità e ai movimenti del collo.",
     "esercizi": [
       {
         "nome": "Shrug",
-        "descrizione": "Con manubri o bilanciere si alzano le spalle verso le orecchie.",
+        "descrizione": "In piedi con manubri o bilanciere, si sollevano le spalle verso le orecchie e poi si abbassano lentamente.",
         "tipo": "palestra",
         "video_url": "Shrug esecuzione corretta tutorial"
       },
       {
         "nome": "Face pull",
-        "descrizione": "Ai cavi, si tira la corda verso il viso aprendo i gomiti.",
+        "descrizione": "Ai cavi, si tira la corda verso il viso portando i gomiti verso l'esterno e avvicinando le scapole.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/IeOqdw9WI90"
       },
       {
         "nome": "Scapular pull-up",
-        "descrizione": "Appesi alla sbarra, si alzano e abbassano solo le scapole.",
+        "descrizione": "Appesi alla sbarra con le braccia distese, si abbassano le scapole sollevando leggermente il corpo, poi si ritorna alla posizione iniziale.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/9M8ylnbriB0"
       }
@@ -177,23 +178,23 @@
   {
     "id": "dorsali",
     "nome": "Dorsali",
-    "funzione": "Tirano il braccio verso il basso e indietro: servono per ogni movimento di trazione.",
+    "funzione": "Portano il braccio verso il basso e indietro e contribuiscono all'adduzione e all'estensione della spalla.",
     "esercizi": [
       {
         "nome": "Trazioni alla sbarra",
-        "descrizione": "Presa prona, si sale col mento sopra la sbarra.",
+        "descrizione": "Con presa prona, si tira il corpo verso l'alto fino a portare il mento sopra la sbarra.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/ImU9MrpIrlY"
       },
       {
         "nome": "Lat machine",
-        "descrizione": "Seduti, si tira la barra verso il petto.",
+        "descrizione": "Seduti alla macchina, si tira la barra verso la parte alta del petto e poi la si riporta lentamente verso l'alto.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/bNmvKpJSWKM"
       },
       {
         "nome": "Rematore con manubrio",
-        "descrizione": "Con un appoggio, si tira il manubrio verso il fianco.",
+        "descrizione": "Con una mano appoggiata a una panca, si tira il manubrio verso il fianco mantenendo la schiena stabile.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/WkFX6_GxAs8"
       }
@@ -202,23 +203,23 @@
   {
     "id": "tricipiti",
     "nome": "Tricipiti",
-    "funzione": "Estendono il gomito: servono per spingere e stendere il braccio.",
+    "funzione": "Estendono il gomito, permettendo di distendere il braccio durante i movimenti di spinta.",
     "esercizi": [
       {
         "nome": "Diamond push-up",
-        "descrizione": "posiziona le mani a terra molto vicine ed esegui un piegamento",
+        "descrizione": "Con le mani vicine sotto il petto e i pollici e gli indici quasi a formare un diamante, si esegue un piegamento mantenendo i gomiti controllati.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/YEdjByGD_A4"
       },
       {
         "nome": "French press",
-        "descrizione": "Distesi, si piegano i gomiti portando il peso dietro la testa e si estende.",
+        "descrizione": "Distesi su una panca, si piegano i gomiti abbassando il peso verso la fronte o dietro la testa, poi si estendono le braccia.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/DVuYVA7DCJk"
       },
       {
         "nome": "Push-down ai cavi",
-        "descrizione": "In piedi, si spinge verso il basso la barra tenendo i gomiti fermi.",
+        "descrizione": "In piedi davanti ai cavi, si spinge la barra verso il basso estendendo i gomiti e mantenendoli vicini al busto.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/1FjkhpZsaxc"
       }
@@ -227,17 +228,17 @@
   {
     "id": "glutei",
     "nome": "Glutei",
-    "funzione": "Estendono l'anca e danno potenza a salto, corsa e salita.",
+    "funzione": "Estendono e stabilizzano l'anca, contribuendo alla potenza nei movimenti di corsa, salto e salita.",
     "esercizi": [
       {
         "nome": "Hip thrust",
-        "descrizione": "Schiena su una panca, si spinge il bacino verso l'alto con un peso.",
+        "descrizione": "Con la parte alta della schiena appoggiata a una panca, si spinge il bacino verso l'alto contraendo i glutei e poi si scende lentamente.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/7oZ_S73UdXU"
       },
       {
         "nome": "rdl",
-        "descrizione": "partendo in piedi e focalizzandosi sul movimento del bacino all'indietro.",
+        "descrizione": "In piedi con bilanciere o manubri, si porta il bacino indietro piegando leggermente le ginocchia e inclinando il busto, poi si torna in posizione eretta.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/hu3jRvTc_po"
       }
@@ -246,17 +247,17 @@
   {
     "id": "femorali",
     "nome": "Femorali",
-    "funzione": "Piegano il ginocchio ed estendono l'anca.",
+    "funzione": "Flettono il ginocchio ed estendono l'anca, contribuendo alla corsa e ai movimenti delle gambe.",
     "esercizi": [
       {
         "nome": "Leg curl",
-        "descrizione": "Alla macchina, si piegano le ginocchia portando i talloni verso i glutei.",
+        "descrizione": "Alla macchina, si piegano le ginocchia portando i talloni verso i glutei e poi si ritorna lentamente.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/_lgE0gPvbik"
       },
       {
         "nome": "Nordic curl",
-        "descrizione": "In ginocchio con i piedi bloccati, si scende in avanti controllando il movimento.",
+        "descrizione": "In ginocchio con i piedi bloccati, si inclina lentamente il corpo in avanti controllando la discesa e usando le braccia per aiutarsi nella risalita.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/ogRu3ToXW6o"
       }
@@ -265,17 +266,17 @@
   {
     "id": "polpacci",
     "nome": "Polpacci",
-    "funzione": "Sollevano il tallone: servono per camminare, correre e saltare.",
+    "funzione": "Permettono la flessione plantare del piede, sollevando il tallone durante camminata, corsa e salto.",
     "esercizi": [
       {
         "nome": "Calf raise in piedi",
-        "descrizione": "In piedi, ci si alza sulle punte e si scende lentamente.",
+        "descrizione": "In piedi, si sollevano i talloni per salire sulle punte, poi si scende lentamente fino alla posizione iniziale.",
         "tipo": "palestra",
         "video_url": "https://www.youtube.com/shorts/_OewEscCsbo"
       },
       {
         "nome": "Salto con la corda",
-        "descrizione": "Salti rapidi e leggeri sulle punte dei piedi.",
+        "descrizione": "Si eseguono piccoli salti ritmici superando la corda, atterrando in modo leggero e controllato sull'avampiede.",
         "tipo": "calisthenics",
         "video_url": "https://www.youtube.com/shorts/r0eVhjgG0ks"
       }
